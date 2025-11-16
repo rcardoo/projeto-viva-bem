@@ -1,0 +1,131 @@
+@media (max-width: 820px) {
+  header {
+    background-image: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 600px;
+    background-color: white;
+  }
+  header .cabecalho-barra {
+    height: 50px;
+    width: 100%;
+  }
+  header .cabecalho-barra .cabecalho-navegacao {
+    width: 70%;
+  }
+  header .cabecalho-barra .cabecalho-navegacao ul li {
+    font-size: 13px;
+  }
+  header .cabecalho-barra img {
+    width: 90px;
+  }
+  header .cabecalho-chamada {
+    width: 90%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+  }
+  header .cabecalho-chamada .chamada-texto {
+    text-align: center;
+    width: 100%;
+  }
+  header .cabecalho-chamada .chamada-acoes {
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  main .secao-importancia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+    gap: 40px;
+  }
+  main .secao-importancia .bloco-texto-principal {
+    width: 90%;
+    height: 40%;
+  }
+  main .secao-importancia .bloco-texto-principal h2 {
+    font-size: 22px;
+  }
+  main .secao-importancia .bloco-texto-principal p {
+    font-size: 15px;
+  }
+  main .secao-importancia .lista-vantagens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  main .secao-importancia .lista-vantagens .item-vantagem {
+    width: 282px;
+    height: 202px;
+  }
+  main .secao-feminina h2 {
+    font-size: 30px;
+  }
+  main .secao-feminina .secao-feminina-cards {
+    width: 90%;
+  }
+  main .secao-masculina h2 {
+    font-size: 30px;
+  }
+  main .secao-masculina .secao-masculina-cards {
+    width: 90%;
+  }
+  main .avisos-importantes {
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+    height: auto;
+  }
+  main .avisos-importantes h2 {
+    font-size: 30px;
+  }
+  main .avisos-importantes .avisos-cards {
+    width: 90%;
+  }
+  footer {
+    height: 800px;
+  }
+  footer .footer-container {
+    height: auto;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  footer .footer-container .footer-sobre {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    width: 90%;
+    height: auto;
+  }
+  footer .footer-container .footer-links {
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    height: auto;
+  }
+  footer .footer-container .footer-contato {
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    height: auto;
+  }
+  footer .footer-copy {
+    width: 90%;
+    text-align: center;
+  }
+}/*# sourceMappingURL=responsive.css.map */
